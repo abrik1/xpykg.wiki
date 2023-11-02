@@ -1,6 +1,6 @@
 # xpykg:basics
 
-Before using xpykg the user must have some prerequisite knowledge before using xpykg. xpykg has some command line flags that performs a specified operation
+Before using xpykg users must have some prerequisite knowledge.. xpykg has some command line flags that performs a specified operation
 
 ## Available Operations:
 - `help`: shows the list of available operations
