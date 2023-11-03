@@ -14,5 +14,5 @@ The `install` operation only installs software present in the xpykg database. Th
 ```
 [xpykg:info]: downloading setup.exe for package emacs
 [xpykg:note]: running installer for package emacs
-[xpykg:success]: emacs installed unsuccessfully
+[xpykg:success]: emacs failed to install... maybe try later
 ```
