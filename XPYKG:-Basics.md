@@ -14,5 +14,5 @@ Before using Xpykg users must have some prerequisite knowledge.. Xpykg has some 
 
 ## Using these operations:
 ```
-Xpykg Flag Arguments
+xpykg flag args
 ```
