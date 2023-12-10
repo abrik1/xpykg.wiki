@@ -1,9 +1,9 @@
-# xpykg:help
+# Xpykg:Help
 The `help` operation displays the list of available operations
 
 ## Output:
 ```
-xpykg: a script for software management for Windows XP
+Xpykg: a script for software management for Windows XP
 =====================================================
 help: view this page
 install: install <pkg>
@@ -12,5 +12,5 @@ search: search <pkg>
 sync: sync software databases
 uninstall: uninstall <pkg>
 upgrade: upgrade packages installed using xpkg
-version: show xpkg version
+version: show xpykg version
 ```
