@@ -1,18 +1,18 @@
 # xpykg:basics
 
-Before using xpykg users must have some prerequisite knowledge.. xpykg has some command line flags that performs a specified operation
+Before using Xpykg users must have some prerequisite knowledge.. Xpykg has some command line flags that performs a specified operation
 
 ## Available Operations:
 - `help`: shows the list of available operations
-- `install`: installs a software present in xpykg database
-- `list`: shows the list of software's available in xpykg's database and indicate whether it is installed or not
-- `search`: searches the packages which matches to the user's arguement
-- `sync`: synchronize xpykg's database from github to computer
-- `uninstall`: remove a software which is installed by xpykg
-- `upgrade`: upgrade the programs installed by xpykg to a higher version
-- `version`: display's xpykg's version  
+- `install`: installs a software present in Xpykg database
+- `list`: shows the list of software's available in Xpykg's database and indicate whether it is installed or not
+- `search`: searches the packages which matches to the user's argument
+- `sync`: synchronize Xpykg's database from Github to computer
+- `uninstall`: remove a software which is installed by Xpykg
+- `upgrade`: upgrade the programs installed by Xpykg to a higher version
+- `version`: display's Xpykg's version  
 
 ## Using these operations:
 ```
-xpykg flag args
+Xpykg Flag Arguments
 ```
